@@ -106,7 +106,7 @@ termux-setup-storage   # required only if you want to move videos to shared stor
 ## Installation
 
 ```bash
-git clone https://github.com/Frhanz79/code-video.git
+git clone https://github.com/pukipli/code-video.git
 cd code-video
 node server.js
 ```
